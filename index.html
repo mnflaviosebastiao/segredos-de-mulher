@@ -281,7 +281,7 @@ const sel=()=>$('[name=k]:checked').value,upd=()=>{const k=sel();$('#pagar').tex
 const pick=(k,rola=true)=>{$(`[name=k][value=${k}]`).checked=true;upd();if(rola)$(innerWidth<821?'.box':'#oferta').scrollIntoView()};
 $$('[name=k]').forEach(r=>r.onchange=upd);$$('[data-buy]').forEach(b=>b.onclick=e=>{e.preventDefault();comprar(b.dataset.buy)});upd();
 $('#pagar').onclick=()=>{const k=sel(),l=CONFIG.links[k];if(!l){$('#aviso').textContent='As vendas abrem em breve. Volte daqui a pouco.';$('#aviso').hidden=false;return}
-ev('InitiateCheckout',{value:P[k],currency:'BRL',content_name:nome[k]});const u=new URL(l);new URLSearchParams(location.search).forEach((v,n)=>u.searchParams.set(n,v));setTimeout(()=>{location.href=u},150)};
+ev('ClicouComprar',{value:P[k],currency:'BRL',content_name:nome[k]},1);const u=new URL(l);new URLSearchParams(location.search).forEach((v,n)=>u.searchParams.set(n,v));setTimeout(()=>{location.href=u},150)};
 
 const LV={
 cartas:{n:'Cartas para a Viúva',h:'Faltavam três botões',c:'travessia',t:['— Posso?','Era a oitava vez que ele perguntava. <em>[…]</em>','— Pode.','O botão cedeu. <em>[…]</em>','— Faltam três — disse ele, com a voz rouca <em>[…]</em>','— Anda logo.','Ela sentiu que ele sorria.','— Não. <em>[…]</em>','Naquela manhã, ela ainda não sabia quem era o homem das cartas. Agora sabia.'],b:'Descobrir quem é ele'},
