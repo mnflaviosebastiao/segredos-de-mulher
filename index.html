@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Segredos de Mulher: romances ilustrados</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="Três romances ilustrados, de letra grande, para ler no celular. Histórias completas de mulheres com mais de cinquenta anos.">
+<meta name="description" content="Romances ilustrados, de letra grande, para ler no celular. Histórias completas de mulheres com mais de cinquenta anos.">
 <link rel="stylesheet" href="fontes.css">
 <style>
 :root{color-scheme:dark;--ink:#f7e9da;--soft:#e2c9bd;--gold:#e6c78f;--hair:#e6c78f55;--panel:#1a050dA6;--wine:#4a0c20}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:84px;background:#14040a}
-body{margin:0;color:var(--ink);font:400 19px/1.65 Jost,'Century Gothic',sans-serif;overflow-x:clip;position:relative;background:linear-gradient(180deg,#14040a 0,#3a0a1a 9%,#5b1029 17%,#2a0713 29%,#160409 40%,#4a0c20 54%,#641230 64%,#2b0713 76%,#5b1029 88%,#14040a 100%)}
+html{scroll-behavior:smooth;scroll-padding-top:84px;background:#0b0406}
+body{margin:0;color:var(--ink);font:400 19px/1.65 Jost,'Century Gothic',sans-serif;overflow-x:clip;position:relative;background:linear-gradient(180deg,#0a0506 0,#130709 12%,#1b080c 22%,#0c0506 36%,#170709 50%,#0b0506 64%,#1a080c 80%,#0a0506 100%)}
 body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.5;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .8 0 0 0 0 .7 0 0 0 .13 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
 h1,h2,h3{font-family:'Cormorant Garamond',Garamond,serif;font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
 h2{font-size:clamp(39px,5.2vw,62px)}h3{font-size:32px}p{margin:0 0 18px}img{display:block;max-width:100%}
@@ -51,7 +51,10 @@ header .btn{min-height:46px;padding:8px 22px;font-size:17px;color:#35071a;white-
 .hero::before{content:"";position:absolute;left:50%;top:44%;width:1100px;height:760px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,#a3243f77,#6b153333 55%,transparent);animation:chama 5s ease-in-out infinite}
 @keyframes chama{0%,100%{opacity:.75}40%{opacity:1}55%{opacity:.82}70%{opacity:.98}}
 .hero .w{position:relative}h1{font-size:clamp(40px,5.6vw,72px);line-height:1.02}.hero .lead{margin:14px auto 30px;max-width:37em}
-.livros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,3vw,42px);max-width:720px;margin:0 auto}
+.livros{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,4vw,56px);max-width:640px;margin:0 auto}
+.livros .p{position:relative}.novo{position:absolute;left:0;top:14px;background:#b3202c;color:#fff3e2;font:500 16px/1 Jost,sans-serif;padding:8px 12px;border-radius:0 3px 3px 0}
+.livros .g{display:block;font:600 clamp(22px,2.7vw,29px)/1.14 'Cormorant Garamond',serif;font-variant-numeric:lining-nums;color:#fff3e2;margin-top:16px;min-height:4.56em;text-wrap:balance}.livros .g,.livros .a,.two>div:last-child{position:relative;z-index:1}.livros .g b{display:block;font-weight:600;color:#f3cf8a}@media(min-width:700px){.livros .g{min-height:3.42em}}
+.mais{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 40px;max-width:760px;margin:34px auto 0;transition:.3s}.mais button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:58px minmax(0,1fr);gap:16px;align-items:center;text-align:left;padding:10px 0;border-top:1px solid var(--hair)}.mais img{width:58px;border-radius:2px}.mais b{display:block;font:500 24px/1.15 'Cormorant Garamond',serif;color:var(--gold)}.mais span{color:var(--soft);font-size:17px;line-height:1.35}.mais button:focus-visible{outline:2px solid #ffe3ad}@media(max-width:700px){.mais{grid-template-columns:minmax(0,1fr);gap:0}}
 .livros button,.trancado .dois button{all:unset;box-sizing:border-box;cursor:pointer;display:block;text-align:center}
 .livros img{width:100%;height:auto;border-radius:3px 6px 6px 3px;box-shadow:0 0 0 1px #e6c78f66,0 26px 60px #000c;transition:transform .5s,box-shadow .5s;transform-origin:left center}
 .livros .p{perspective:1300px;display:block;border-radius:3px;background:linear-gradient(90deg,#f7ead0,#d8bb8b)}
@@ -60,7 +63,7 @@ header .btn{min-height:46px;padding:8px 22px;font-size:17px;color:#35071a;white-
 .livros .a{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:18px;min-height:46px;padding:4px 22px 4px 16px;border:1px solid var(--gold);border-radius:99px;background:#2a0713;font-weight:500;color:#ffe9bf;font-size:19px;transition:.3s}.livros button:hover .a{background:var(--gold);color:#35071a}.livros button:hover .a .i{stroke:#35071a}.livros .a .i{width:26px;height:26px;stroke-width:1.700}
 .livros button:nth-child(1) .p{animation:chamar 7s 1.6s infinite}.livros button:nth-child(2) .p{animation:chamar 7s 2s infinite}.livros button:nth-child(3) .p{animation:chamar 7s 2.4s infinite}
 @keyframes chamar{0%,9%,100%{transform:none}4.500%{transform:translateY(-9px)}}
-.livros.off{opacity:0;transform:scale(.97);transition:.3s}
+.mais.off,.livros.off{opacity:0;transform:scale(.97);transition:.3s}
 .aberto{max-width:940px;margin:0 auto;text-align:left}
 .folhas{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:560px;perspective:2400px}
 .pag{grid-column:2;background:linear-gradient(90deg,#d9c19a 0,#f6ead2 7%,#fbf2df);color:#2b1712;border-radius:0 5px 5px 0;padding:36px 38px 32px;display:flex;flex-direction:column;box-shadow:0 34px 80px #000b}
@@ -76,18 +79,19 @@ header .btn{min-height:46px;padding:8px 22px;font-size:17px;color:#35071a;white-
 .trancado p{margin:0;font-size:20px;line-height:1.4}.trancado p b{font:500 29px/1.15 'Cormorant Garamond',serif;display:block;margin-bottom:4px}
 .volta{all:unset;cursor:pointer;color:var(--soft);text-decoration:underline;text-underline-offset:5px;font-size:17px;padding:14px 8px;margin-top:8px}.volta:focus-visible{outline:2px solid #ffe3ad}.hero .cv{text-align:center}
 .garante{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 34px;list-style:none;padding:0;margin:30px 0 0;color:var(--soft);font-size:17px}.garante li{display:flex;gap:10px;align-items:center}.garante .i{width:26px;height:26px;stroke-width:1.600}
-@media(max-width:820px){.hero .lead{font-size:19px;margin-bottom:24px}.livros .a{font-size:18px;margin-top:14px;gap:5px;padding:4px 14px 4px 9px;width:100%}.livros .a .i{width:22px;height:22px}
+@media(max-width:820px){.hero .lead{font-size:19px;margin-bottom:24px}.livros .a{font-size:18px;margin-top:10px;gap:5px;padding:4px 14px 4px 9px;width:100%}.livros .a .i{width:22px;height:22px}
 .folhas{display:block;min-height:0}.pag{border-radius:5px;padding:0 24px 26px}.pag .cena{display:block;width:calc(100% + 48px);max-width:none;margin:0 -24px 22px;height:230px;object-fit:cover;object-position:50% 18%;border-radius:5px 5px 0 0}.pag h2{font-size:34px}
 .tampa{left:0;width:100%}.tampa .v{display:none}.tampa img{object-position:50% 0}
-.trancado{grid-template-columns:auto minmax(0,1fr);gap:16px 18px;padding:20px 18px}.trancado .dois button{width:56px}.trancado .dois{gap:8px}.trancado>.btn{grid-column:1/-1;width:100%;padding-inline:14px}.trancado p{font-size:18px}.trancado p b{font-size:26px}.garante{flex-direction:column;align-items:flex-start;max-width:300px;margin-inline:auto}}
+.trancado{grid-template-columns:minmax(0,1fr);gap:16px;padding:20px 18px}.trancado p{order:-1}.trancado .dois button{width:56px}.trancado .dois{gap:8px}.trancado>.btn{grid-column:1/-1;width:100%;padding-inline:14px}.trancado p{font-size:18px}.trancado p b{font-size:26px}.garante{flex-direction:column;align-items:flex-start;max-width:300px;margin-inline:auto}}
 </style>
 <header><div class="w"><span class="logo"><svg class="i" aria-hidden="true"><use href="#fech"/></svg>Segredos de Mulher</span>
-<nav><a href="#carta">A carta</a><a href="#contos">Os contos</a><a href="#quiz">Qual é o seu</a><a href="#duvidas">Dúvidas</a></nav>
+<nav><a href="#banho">O peão</a><a href="#maos">O massagista</a><a href="#contos">Os contos</a><a href="#duvidas">Dúvidas</a></nav>
 <a class="btn" href="#oferta">Quero ler</a></div></header>
 <section class="hero"><div class="w">
 <div id="escolha"><h1>Você só pode abrir um. Qual vai ser?</h1>
-<p class="lead">Três romances picantes e ilustrados, com mulheres de mais de cinquenta anos no centro da história. Toque na capa que mais chamou você.</p>
-<div class="livros"><button data-abre="cartas" aria-label="Abrir Cartas para a Viúva"><span class="p"><img src="img/capa-cartas.jpg" alt="" width="640" height="1024"></span><span class="a"><svg class="i" aria-hidden="true"><use href="#fech"/></svg>Abrir</span></button><button data-abre="massagista" aria-label="Abrir As Mãos do Massagista"><span class="p"><img src="img/capa-massagista.jpg" alt="" width="640" height="1024"></span><span class="a"><svg class="i" aria-hidden="true"><use href="#fech"/></svg>Abrir</span></button><button data-abre="mascaras" aria-label="Abrir A Noite das Máscaras"><span class="p"><img src="img/capa-mascaras.jpg" alt="" width="640" height="1024"></span><span class="a"><svg class="i" aria-hidden="true"><use href="#fech"/></svg>Abrir</span></button></div></div>
+<p class="lead">Romances picantes para ler de porta trancada. Toque na capa e espie.</p>
+<div class="livros"><button data-abre="peao" aria-label="Abrir O Peão e a Patroa"><span class="p"><img src="img/capa-peao.jpg" alt="" width="640" height="1024"><i class="novo">Conto novo</i></span><span class="g"><b>Ela viu o peão no banho.</b> E não conseguiu ir embora</span><span class="a"><svg class="i" aria-hidden="true"><use href="#fech"/></svg>Abrir</span></button><button data-abre="massagista" aria-label="Abrir As Mãos do Massagista"><span class="p"><img src="img/capa-massagista.jpg" alt="" width="640" height="1024"></span><span class="g"><b>Ele tem 39. Ela, 56.</b> E ele já sabia quem ela era</span><span class="a"><svg class="i" aria-hidden="true"><use href="#fech"/></svg>Abrir</span></button></div>
+<div class="mais"><button data-abre="mascaras"><img src="img/capa-mascaras.jpg" alt=""><span><b>A Noite das Máscaras</b>Uma dança, com uma única condição</span></button><button data-abre="cartas"><img src="img/capa-cartas.jpg" alt=""><span><b>Cartas para a Viúva</b>Três homens, uma carta sem assinatura</span></button></div></div>
 <div class="aberto" id="aberto" hidden></div>
 <ul class="garante"><li><svg class="i" aria-hidden="true"><use href="#livro"/></svg>PDF de letra grande, para o celular</li><li><svg class="i" aria-hidden="true"><use href="#olho"/></svg>Discreto: o acesso chega só no seu e-mail</li><li><svg class="i" aria-hidden="true"><use href="#relog"/></svg>7 dias para pedir reembolso</li></ul>
 </div></section>
@@ -97,39 +101,52 @@ header .btn{min-height:46px;padding:8px 22px;font-size:17px;color:#35071a;white-
 @media(max-width:820px){.two{grid-template-columns:minmax(0,1fr);gap:36px}}
 .arch{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 4px 4px;box-shadow:0 0 0 1px var(--hair),0 0 0 11px #14040a55,0 0 0 12px var(--hair),0 30px 70px #0009}
 @media(max-width:820px){.two .arch{width:min(100%,360px);margin:12px auto 0}}
-#lacre{all:unset;box-sizing:border-box;cursor:pointer;display:block;position:relative;width:100%;max-width:540px;aspect-ratio:1.5;border-radius:5px;background:linear-gradient(160deg,#f2dfc2,#d9bd94);box-shadow:0 26px 60px #000a;overflow:hidden}
-#lacre:focus-visible{outline:2px solid #ffe3ad;outline-offset:5px}#lacre>svg{position:absolute;inset:0;width:100%;height:100%}
-#lacre .nome{position:absolute;left:0;right:0;bottom:9%;text-align:center;font:400 clamp(21px,3vw,27px) 'Petit Formal Script',cursive;color:#2a2457}
-#lacre .selo{transform-origin:270px 188px;transition:transform .35s}#lacre:hover .selo{transform:scale(1.07)}
-.dica{font-size:18px;color:var(--soft);margin:18px 0 0}
-.letter{background:linear-gradient(170deg,#fbf1de,#efdcbd);box-shadow:0 26px 60px #0009;padding:clamp(26px,4vw,46px);font:400 clamp(19px,2vw,21px)/1.8 'Petit Formal Script',cursive;color:#2a2457;margin:0 0 28px;border-radius:3px}
-.letter p{margin:0 0 14px}.letter p:last-child{margin:0}.in{animation:in .9s ease}@keyframes in{from{opacity:0;transform:translateY(22px)}}
+.in{animation:in .9s ease}@keyframes in{from{opacity:0;transform:translateY(22px)}}
+.cena2{position:relative;border-radius:6px;overflow:hidden;max-width:460px;width:100%;margin:auto;box-shadow:0 0 0 1px var(--hair),0 30px 70px #000a;background:#000}
+.cena2 img{width:100%;aspect-ratio:4/5;object-fit:cover}
+#cx{touch-action:pan-y;cursor:crosshair;--x:26%;--y:72%}#cx::after{content:"";position:absolute;inset:0;pointer-events:none;transition:opacity 1.6s;background:radial-gradient(circle 175px at var(--x) var(--y),#0000 0 40%,#050203b0 76%,#050203f7 100%)}
+#cx.solta{animation:vaga 7s ease-in-out infinite}@property --x{syntax:"<percentage>";inherits:true;initial-value:26%}@property --y{syntax:"<percentage>";inherits:true;initial-value:72%}@keyframes vaga{0%,100%{--x:20%;--y:80%}35%{--x:34%;--y:60%}70%{--x:74%;--y:84%}}
+#banho.luz #cx::after{opacity:0}#banho.luz #cx{cursor:default}
+#lanterna{all:unset;box-sizing:border-box;position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:2;white-space:nowrap;cursor:pointer;min-height:48px;display:flex;align-items:center;padding:8px 20px;border-radius:99px;background:#0a0506d9;border:1px solid var(--hair);color:#ffe9bf;font-size:18px}#lanterna:focus-visible{outline:2px solid #ffe3ad}#banho.luz #lanterna{display:none}
+#b2{padding-top:20px}.fala{font:500 clamp(27px,3.2vw,34px)/1.25 'Cormorant Garamond',serif;color:var(--ink);margin:0 0 16px}
+.esc{display:grid;gap:12px;margin:28px 0 0;max-width:460px}.esc .btn{width:100%}
+#pontos{display:grid;margin:6px 0 26px;max-width:480px}#pontos button{all:unset;box-sizing:border-box;cursor:pointer;min-height:64px;display:flex;align-items:center;gap:16px;padding:12px 8px;border-top:1px solid var(--hair);font-size:21px}#pontos button::before{content:"";width:14px;height:14px;border-radius:50%;border:1px solid var(--gold);flex:none}#pontos [aria-pressed=true]::before{background:#f0a24d;box-shadow:0 0 18px #f0a24d}#pontos button:hover{color:var(--gold)}#pontos button:focus-visible{outline:2px solid #ffe3ad}
 </style>
-<section id="carta"><div class="w two"><img class="arch" id="cartaimg" src="img/carta.jpg" alt="Celina, de vestido verde, com a carta que acabou de receber">
-<div><h2>Esta carta não é para você. Abra mesmo assim.</h2><p class="lead">Celina a encontrou numa terça-feira, por baixo da porta, junto com a conta de luz. Sem selo e sem remetente.</p>
-<div id="fechada"><button id="lacre" aria-label="Romper o lacre e abrir a carta"><svg viewBox="0 0 540 360" preserveAspectRatio="none" aria-hidden="true"><path d="M0 360L215 165M540 360L325 165" stroke="#a9834f" stroke-opacity=".55" fill="none"/><path d="M0 0H540L290 202Q270 217 250 202Z" fill="#ead2ab" stroke="#a9834f" stroke-opacity=".6"/><g class="selo"><path d="M270 143c14-3 21 6 31 11 11 6 16 14 14 27-1 11 3 19-5 28-9 10-17 19-31 22-13 3-22-2-33-8-11-5-20-12-21-26-1-12-3-22 5-33 8-12 24-18 40-21z" fill="#8f1230"/><circle cx="270" cy="188" r="31" fill="none" stroke="#d2516b" stroke-width="1.5"/><path d="M264.500 193a10 10 0 1 1 11 0L280 207H260z" fill="none" stroke="#f0b9b9" stroke-width="1.700"/></g></svg><span class="nome">Para Celina</span></button><p class="dica">Toque no lacre para abrir.</p></div>
-<div id="l1" hidden><div class="letter"><p>Celina,</p><p>ontem você regou as samambaias de vestido verde. A alça caiu do ombro e você não arrumou. Eu passava na calçada e esqueci para onde estava indo.</p><p>Você acha que ninguém mais a olha. Eu olho.</p><p>Se quiser outra carta, amarre um lenço vermelho na janela da sala.</p></div>
-<button class="btn" id="lenco">Amarrar o lenço vermelho</button></div>
-<div id="l2" hidden><p>Na manhã seguinte, havia outro envelope.</p><div class="letter"><p>Celina,</p><p>vi o lenço e precisei me sentar.</p><p>Hoje vou lhe contar das minhas mãos. Não são bonitas, são de trabalho. Mas sabem ter paciência.</p></div><p>O resto desta carta está no livro. Antes, uma pergunta.</p><a class="btn" href="#suspeitos">Quem está escrevendo?</a></div>
+<section id="banho"><div class="w two"><div class="cena2 solta" id="cx"><img draggable="false" src="img/banho.jpg" alt="Eugênia, escondida atrás da parede do estábulo, vê Bento de costas debaixo da água"><button id="lanterna">Arraste a luz pela cena</button></div>
+<div><h2>Ela foi pegar um ladrão no estábulo. Procure com ela.</h2>
+<div id="b0"><p class="lead">Eugênia tem 58 anos e manda na fazenda aos gritos. Toda noite, uma luz fica acesa onde ninguém devia estar. Ela foi até lá no escuro.</p></div>
+<div id="b1" hidden><p class="lead" style="margin-bottom:24px">Era Bento, o peão de 24 anos com quem ela gritava todos os dias. O assobio dele parou. Ele não se virou.</p><p class="fala">— Tá frio aí fora, dona.</p><p class="fala">— Se a senhora quiser olhar, eu não me importo, não. Mas chegue mais perto da luz.</p><div class="esc"><button class="btn" id="perto">Chegar mais perto</button><button class="btn line" id="embora">Ir embora</button></div></div>
+<div id="b2" hidden><p class="fala" id="bt"></p><p class="lead" style="margin-bottom:26px">O que ela fez depois está em <b>O Peão e a Patroa</b>: 89 páginas ilustradas, completas em um só livro.</p><button class="btn" data-ja2="peao"></button></div>
 </div></div></section>
+<section id="maos"><div class="w two"><div class="cena2"><img id="mimg" src="img/elias.jpg" alt="Elias, o massagista, na porta de casa"></div>
+<div><h2>As mãos dele acharam um segredo no corpo dela. Onde?</h2><p class="lead" style="margin-bottom:22px">Helena tem 56 anos, e fazia oito que ninguém a tocava. Elias tem 39 e olhou para ela como quem reconhece alguém. Toque no seu palpite.</p>
+<div id="pontos"><button aria-pressed="false" data-r="Ali ela ficava muda, e ele demorava mais. Mas o segredo não estava na nuca.">Na nuca</button><button aria-pressed="false" data-s data-r="Os dedos pararam. A boca dele chegou perto do ouvido dela: “A senhora está guardando um segredo aqui.” Ela nunca o tinha contado a ninguém.">No ombro esquerdo</button><button aria-pressed="false" data-r="Quando ele desenhava círculos ali, ela suspirava. O segredo, porém, ficava em outro lugar.">Na base das costas</button></div>
+<div id="toque" role="status"></div></div></div></section>
 
 <style>
-.sus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
-.sus button{all:unset;box-sizing:border-box;cursor:pointer;display:block;text-align:center}
-.sus .f{position:relative;border-radius:999px 999px 4px 4px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 0 0 1px var(--hair)}
-.sus img{width:100%;height:100%;object-fit:cover;filter:brightness(.38) saturate(.5) sepia(.35);transition:filter .7s}
-.sus button:hover img{filter:brightness(.62) saturate(.7) sepia(.2)}.sus [aria-pressed=true] img{filter:none}.sus [aria-pressed=true] .f{box-shadow:0 0 0 1px var(--gold),0 0 60px #e6a44f55}
-.sus button:focus-visible .f{outline:2px solid #ffe3ad;outline-offset:4px}
-.sus b{display:block;font:500 31px/1.15 'Cormorant Garamond',serif;margin:20px 0 6px}.sus span{color:var(--soft);display:block;max-width:17em;margin:auto}
-#palpite{min-height:3.6em;margin:40px auto 0;font:italic 500 clamp(24px,2.700vw,29px)/1.35 'Cormorant Garamond',serif;color:var(--gold);max-width:26em}
-@media(max-width:700px){.sus button{display:grid;grid-template-columns:118px minmax(0,1fr);gap:0 20px;align-items:center;text-align:left}.sus{grid-template-columns:minmax(0,1fr)}.sus .f{grid-row:1/3}.sus b{margin:0;align-self:end}.sus span{margin:4px 0 0;align-self:start;font-size:18px;line-height:1.45}}
+.buy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.050fr);gap:64px;align-items:center}@media(max-width:820px){.buy{grid-template-columns:minmax(0,1fr);gap:40px}}
+.caps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.caps img{width:100%;border-radius:3px;box-shadow:0 0 0 1px #e6c78f66,0 18px 40px #000c}
+.per{list-style:none;padding:0;margin:26px 0 24px}.per li{display:flex;gap:18px;align-items:center;padding:15px 0;border-top:1px solid #e6c78f2b;font-size:20px;line-height:1.4}
+.box{background:var(--panel);border:1px solid var(--hair);border-radius:6px;padding:clamp(22px,3.600vw,44px);box-shadow:0 0 0 8px #14040a33,0 0 0 9px #e6c78f22;margin:0 9px}.box fieldset{border:0;padding:0;margin:0}.box legend{font:500 36px/1.1 'Cormorant Garamond',serif;margin-bottom:18px;padding:0}
+.box label{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:16px;align-items:center;min-height:68px;padding:14px 8px;border-top:1px solid var(--hair);cursor:pointer}
+.box label:has(:checked){background:linear-gradient(90deg,#e6c78f24,transparent)}.box input{appearance:none;-webkit-appearance:none;width:16px;height:16px;margin:0 4px;transform:rotate(45deg);border:1px solid var(--gold);cursor:pointer}.box input:checked{background:var(--gold);box-shadow:0 0 16px #e6c78f99}
+.box .deg,.box .op{border:1px solid var(--hair);border-radius:5px;margin-bottom:12px;padding:16px 14px}.cab{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:0 0 14px;font-size:21px;line-height:1.3}.cab b{white-space:nowrap;font:500 27px/1 'Cormorant Garamond',serif;font-variant-numeric:lining-nums;color:var(--gold)}.box .op{font-size:21px;line-height:1.3}.box label.tudo{grid-template-columns:20px minmax(0,1fr);border:2px solid #f3cf8a;padding:22px 14px;background:linear-gradient(135deg,#6b153366,#e6c78f1f)}.tudo>span{font-size:24px}.box .tudo small{font-size:18px;margin-top:4px}
+.risca{position:relative;display:inline-block;padding:0 5px;font-size:22px;color:#cdb3a6}.risca::before,.risca::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:#e8414e;transform:rotate(14deg)}.risca::after{transform:rotate(-14deg)}
+.tudo strong{display:block;font:600 clamp(56px,15vw,68px)/1 'Cormorant Garamond',serif;font-variant-numeric:lining-nums;color:#ffdc96;text-shadow:0 0 34px #f0a24d77;margin:8px 0 4px;white-space:nowrap}
+.op em{display:inline-block;font-style:normal;font-size:16px;color:#35071a;background:#f3cf8a;border-radius:3px;padding:3px 9px;margin-top:8px}.op em i{font-style:normal}.box .op:has(:checked),.deg:has(:checked){border-color:var(--gold);box-shadow:0 0 26px #e6c78f2e}
+.ou{text-align:center;margin:22px 0 14px;color:var(--soft)}.uns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.box .um{display:block;position:relative;border:0;padding:0;text-align:center;font-size:16px;line-height:1.2;min-height:0}.box .um:has(:checked){background:none}.um input{position:absolute;opacity:0}.um img{width:100%;border-radius:3px;margin:0;opacity:.72;transition:.3s}.um:has(:checked) img{opacity:1;box-shadow:0 0 0 2px var(--gold),0 0 26px #e6c78f88;transform:translateY(-4px)}.um:has(:focus-visible){outline:2px solid #ffe3ad;outline-offset:4px}
+@media(max-width:480px){.box{padding:22px 14px;margin:0}.box label.op{grid-template-columns:20px minmax(0,1fr) auto;gap:12px}.buy .caps{display:none}}
+.selo{display:grid;gap:9px;list-style:none;padding:0;margin:20px 0 0;font-size:17px;color:var(--soft)}.selo li{display:flex;gap:12px;align-items:center}.selo .i{width:26px;height:26px}
+.box small{display:block;font-size:16px;color:var(--soft)}.box label b{white-space:nowrap;font:500 27px/1 'Cormorant Garamond',serif;font-variant-numeric:lining-nums;color:var(--gold)}
+.box .btn{width:100%;margin-top:22px;font-size:21px;min-height:66px}.box .n{font-size:16px;margin:18px 0 0;text-align:center;color:var(--soft)}
+#aviso{border:1px solid var(--gold);padding:12px 16px;margin:16px 0 0;font-size:17px}h2,h3{font-variant-numeric:lining-nums}
 </style>
-<section id="suspeitos" class="c"><div class="w"><h2>Três homens na sombra. Um deles escreve as cartas.</h2><p class="lead">Celina passou batom para ir à padaria só para descobrir. Toque em um deles para acender a luz.</p>
-<div class="sus">
-<button aria-pressed="false" data-r="Boa aposta. Quando ela disse que o coração disparou por causa da escada, ele respondeu que o consultório era no térreo."><div class="f"><img src="img/renato.jpg" alt=""></div><b>Doutor Renato</b><span>Cardiologista. Aquece o estetoscópio na mão antes de encostar.</span></button>
-<button aria-pressed="false" data-r="Faz sentido. Quem melhor do que o carteiro para entregar uma carta sem selo?"><div class="f"><img src="img/tomas.jpg" alt=""></div><b>Tomás</b><span>O carteiro. Encosta no portão como quem tem a tarde toda.</span></button>
-<button aria-pressed="false" data-r="Curioso. Quando Celina atravessa a rua, ele sempre baixa os olhos para algum relógio."><div class="f"><img src="img/vicente.jpg" alt=""></div><b>Vicente</b><span>O relojoeiro da loja em frente. Cumprimenta só com a cabeça.</span></button></div>
-<p id="palpite" role="status">Um deles já esteve mais perto dela do que ela imagina.</p></div></section>
+<section id="oferta"><div class="w buy"><div><div class="caps" style="margin:0 0 36px"><img src="img/capa-peao.jpg" alt="Capa de O Peão e a Patroa"><img src="img/capa-massagista.jpg" alt="Capa de As Mãos do Massagista"><img src="img/capa-mascaras.jpg" alt="Capa de A Noite das Máscaras"><img src="img/capa-cartas.jpg" alt="Capa de Cartas para a Viúva"></div><h2>Quanto mais você abre, menos paga por conto</h2><ul class="per"><li><svg class="i" aria-hidden="true"><use href="#vela"/></svg>O que Bento escondia, toda noite, no fundo do estábulo?</li><li><svg class="i" aria-hidden="true"><use href="#oleo"/></svg>Por que Elias olhou para Helena como quem a reconhece?</li><li><svg class="i" aria-hidden="true"><use href="#masc"/></svg>Como o homem de máscara sabia da pinta?</li></ul></div>
+<div class="box"><fieldset><legend>Quantos você quer abrir?</legend>
+<div class="deg"><p class="cab"><span>Um conto<small>Toque na capa que você quer</small></span><b>R$&nbsp;<span data-p="peao">14,90</span></b></p><div class="uns"><label class="um"><input type="radio" name="k" value="peao"><img src="img/capa-peao.jpg" alt="O Peão e a Patroa"></label><label class="um"><input type="radio" name="k" value="massagista"><img src="img/capa-massagista.jpg" alt="As Mãos do Massagista"></label><label class="um"><input type="radio" name="k" value="mascaras"><img src="img/capa-mascaras.jpg" alt="A Noite das Máscaras"></label><label class="um"><input type="radio" name="k" value="cartas"><img src="img/capa-cartas.jpg" alt="Cartas para a Viúva"></label></div></div>
+<label class="op"><input type="radio" name="k" value="dupla"><span>Os dois mais quentes<small>O Peão + O Massagista</small><em>R$&nbsp;<i data-u="dupla,2">12,45</i> cada</em></span><b>R$&nbsp;<span data-p="dupla">24,90</span></b></label>
+<label class="op tudo"><input type="radio" name="k" value="todos" checked><span>Os quatro contos<small>Separados: <span class="risca">R$&nbsp;<span id="soma">59,60</span></span></small><strong>R$&nbsp;<span data-p="todos">35,90</span></strong><em>R$&nbsp;<i data-u="todos,4">8,98</i> cada, o menor preço</em></span></label></fieldset>
+<button class="btn" id="pagar">Quero os quatro por R$ 35,90</button><p id="aviso" role="alert" hidden></p><ul class="selo"><li><svg class="i" aria-hidden="true"><use href="#cad"/></svg>Pix ou cartão, pagamento único</li><li><svg class="i" aria-hidden="true"><use href="#livro"/></svg>Pagou, o acesso chega no seu e-mail. Dá para ler hoje à noite</li><li><svg class="i" aria-hidden="true"><use href="#relog"/></svg>7 dias para pedir o dinheiro de volta</li></ul><p class="n">Para maiores de 18 anos.</p></div></div></section>
 
 <style>
 #calor input{width:100%;height:48px;appearance:none;-webkit-appearance:none;background:none;margin:8px 0 0;cursor:pointer;display:block}
@@ -140,103 +157,63 @@ header .btn{min-height:46px;padding:8px 22px;font-size:17px;color:#35071a;white-
 .ends{display:flex;justify-content:space-between;font-size:17px;color:var(--soft);margin-bottom:36px}
 #caltx{min-height:13.500em}#caltx h3{color:var(--gold);font-size:40px;margin-bottom:12px}#caltx q{display:block;font:italic 500 28px/1.3 'Cormorant Garamond',serif;quotes:"“" "”"}
 </style>
-<section id="calor"><div class="w two"><div><img id="calimg" class="arch" src="img/lenco.jpg" alt=""></div><div>
-<h2>Até onde você teria coragem de ir?</h2><p class="lead">Arraste a chama. Cada passo leva para mais perto da porta que Santa Aurora não pode ver aberta.</p>
+<section id="calor"><div class="w two"><div><img id="calimg" class="arch" src="img/descalco.jpg" alt=""></div><div>
+<h2>Até onde você teria coragem de ir?</h2><p class="lead">Arraste a chama. Cada passo leva para mais perto da porta fechada.</p>
 <label for="temp">Temperatura da história</label><input id="temp" type="range" min="0" max="4" step="1" value="0"><div class="ends" aria-hidden="true"><span>Um olhar</span><span>Porta fechada</span></div>
-<div id="caltx" aria-live="polite"><h3>O olhar</h3><q>Eu passava na calçada e esqueci para onde estava indo.</q><p style="margin-top:14px">Tudo começa pequeno. Alguém repara numa mulher que já tinha se acostumado a não ser vista.</p></div></div></div></section>
+<div id="caltx" aria-live="polite"><h3>O olhar</h3><q>A senhora, por exemplo, tá com calor.</q><p style="margin-top:14px">Ele chega descalço, com a camisa aberta. Ela diz que está é com raiva.</p></div></div></div></section>
 
 <style>
-.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--hair);margin:0 0 46px}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--hair);margin:0 0 46px}
 .tabs button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:12px;padding:18px 8px 20px;font:500 23px/1.15 'Cormorant Garamond',serif;color:var(--soft);text-align:center;border-bottom:2px solid transparent;margin-bottom:-1px;opacity:.72}
 .tabs [aria-selected=true]{opacity:1;color:var(--ink);border-color:var(--gold)}.tabs button:hover{opacity:1}.tabs button:focus-visible{outline:2px solid #ffe3ad}
 .conto{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:64px;align-items:center;text-align:left}
 .conto img{width:100%;max-width:360px;margin:auto;border-radius:3px;box-shadow:0 34px 80px #000b,0 0 70px #e6a44f22}
 .conto h3{font-size:clamp(38px,4.600vw,54px);margin-bottom:18px}.conto dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 24px;margin:26px 0 32px;padding-top:22px;border-top:1px solid var(--hair)}.conto dt{color:var(--gold)}.conto dd{margin:0}
-@media(max-width:760px){.conto{grid-template-columns:minmax(0,1fr);gap:36px}.conto img{max-width:250px}.tabs button{font-size:19px}}
+@media(max-width:760px){.conto{grid-template-columns:minmax(0,1fr);gap:36px}.conto img{max-width:250px}.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs button{font-size:21px;border-bottom:1px solid var(--hair)}}
 </style>
-<section id="contos" class="c"><div class="w"><h2>Três mulheres. Três portas.</h2><p class="lead">Cada história começa e termina no próprio livro. Você pode ler só uma, ou as três em qualquer ordem.</p>
-<div class="tabs" role="tablist" aria-label="Contos"><button role="tab" id="t0" aria-controls="p0" aria-selected="true"><svg class="i" aria-hidden="true"><use href="#env"/></svg>Cartas para a Viúva</button><button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1"><svg class="i" aria-hidden="true"><use href="#oleo"/></svg>As Mãos do Massagista</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><svg class="i" aria-hidden="true"><use href="#masc"/></svg>A Noite das Máscaras</button></div>
-<div class="conto" role="tabpanel" id="p0" aria-labelledby="t0"><img src="img/capa-cartas.jpg" alt="Capa de Cartas para a Viúva"><div><h3>Cartas para a Viúva</h3><p>Celina tem 57 anos e é chamada de viúva há quatro. Então começam a chegar cartas sem assinatura, de alguém que sabe a cor do vestido dela e o que ela perdeu. Três homens da cidade poderiam tê-las escrito.</p><p>O nome dele estava guardado numa caixa azul, dentro da casa dela.</p><dl><dt>Tem</dt><dd>cartas de amor, um mistério e uma noite de chuva</dd><dt>Tamanho</dt><dd>65 páginas ilustradas</dd></dl><a class="btn" data-buy="cartas" href="#oferta">Quero este por R$ 14,90</a></div></div>
+<section id="contos" class="c"><div class="w"><h2>Quatro mulheres. Quatro portas.</h2><p class="lead">Cada história começa e termina no próprio livro. Você pode ler só uma, ou todas em qualquer ordem.</p>
+<div class="tabs" role="tablist" aria-label="Contos"><button role="tab" id="t0" aria-controls="p0" aria-selected="true"><svg class="i" aria-hidden="true"><use href="#vela"/></svg>O Peão e a Patroa</button><button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1"><svg class="i" aria-hidden="true"><use href="#oleo"/></svg>As Mãos do Massagista</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><svg class="i" aria-hidden="true"><use href="#masc"/></svg>A Noite das Máscaras</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><svg class="i" aria-hidden="true"><use href="#env"/></svg>Cartas para a Viúva</button></div>
+<div class="conto" role="tabpanel" id="p0" aria-labelledby="t0"><img src="img/capa-peao.jpg" alt="Capa de O Peão e a Patroa"><div><h3>O Peão e a Patroa</h3><p>Eugênia tem 58 anos, quatrocentas cabeças de gado e só conhece um jeito de esconder o que sente: gritar. Bento tem 24, chegou descalço para não gastar a bota e percebe tudo antes dela.</p><p>Toda noite, ele some no fundo do estábulo. Ela decide descobrir por quê.</p><dl><dt>Tem</dt><dd>uma patroa mandona, um peão sem malícia e um banho ao luar</dd><dt>Tamanho</dt><dd>89 páginas ilustradas</dd></dl><a class="btn" data-buy="peao" href="#oferta">Quero este por R$ 14,90</a></div></div>
 <div class="conto" role="tabpanel" id="p1" aria-labelledby="t1" hidden><img src="img/capa-massagista.jpg" alt="Capa de As Mãos do Massagista"><div><h3>As Mãos do Massagista</h3><p>Helena tem 56 anos e põe uma xícara só na mesa há oito. Quando o ombro trava, a amiga lhe dá um cartão: Elias, a última casa da Rua das Acácias. Ele tem 39 anos, mãos calmas e olhou para ela como quem reconhece alguém.</p><p>Ele também espera há oito anos. E não é coincidência.</p><dl><dt>Tem</dt><dd>um homem mais novo, um passado em comum e uma festa de São João</dd><dt>Tamanho</dt><dd>71 páginas ilustradas</dd></dl><a class="btn" data-buy="massagista" href="#oferta">Quero este por R$ 14,90</a></div></div>
 <div class="conto" role="tabpanel" id="p2" aria-labelledby="t2" hidden><img src="img/capa-mascaras.jpg" alt="Capa de A Noite das Máscaras"><div><h3>A Noite das Máscaras</h3><p>Marlene tem 54 anos, trinta de casada, e conhece o segredo de todo mundo pelo balcão da farmácia. Ninguém conhece o dela. Até chegar um envelope preto, com uma máscara de renda e um convite para três sábados num casarão à luz de velas.</p><p>O homem que a espera sabe coisas que ela nunca contou a ninguém.</p><dl><dt>Tem</dt><dd>baile, dança, um desconhecido e uma virada no fim</dd><dt>Tamanho</dt><dd>63 páginas ilustradas</dd></dl><a class="btn" data-buy="mascaras" href="#oferta">Quero este por R$ 14,90</a></div></div>
+<div class="conto" role="tabpanel" id="p3" aria-labelledby="t3" hidden><img src="img/capa-cartas.jpg" alt="Capa de Cartas para a Viúva"><div><h3>Cartas para a Viúva</h3><p>Celina tem 57 anos e é chamada de viúva há quatro. Então começam a chegar cartas sem assinatura, de alguém que sabe a cor do vestido dela e o que ela perdeu. Três homens da cidade poderiam tê-las escrito.</p><p>O nome dele estava guardado numa caixa azul, dentro da casa dela.</p><dl><dt>Tem</dt><dd>cartas de amor, um mistério e uma noite de chuva</dd><dt>Tamanho</dt><dd>65 páginas ilustradas</dd></dl><a class="btn" data-buy="cartas" href="#oferta">Quero este por R$ 14,90</a></div></div>
 </div></section>
-
-<style>
-.buy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.050fr);gap:64px;align-items:center}@media(max-width:820px){.buy{grid-template-columns:minmax(0,1fr);gap:40px}}
-.caps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.caps img{width:100%;border-radius:3px;box-shadow:0 0 0 1px #e6c78f66,0 18px 40px #000c}
-.per{list-style:none;padding:0;margin:26px 0 24px}.per li{display:flex;gap:18px;align-items:center;padding:15px 0;border-top:1px solid #e6c78f2b;font-size:20px;line-height:1.4}
-.box{background:var(--panel);border:1px solid var(--hair);border-radius:6px;padding:clamp(22px,3.600vw,44px);box-shadow:0 0 0 8px #14040a33,0 0 0 9px #e6c78f22;margin:0 9px}.box fieldset{border:0;padding:0;margin:0}.box legend{font:500 36px/1.1 'Cormorant Garamond',serif;margin-bottom:18px;padding:0}
-.box label{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:16px;align-items:center;min-height:68px;padding:14px 8px;border-top:1px solid var(--hair);cursor:pointer}
-.box label:has(:checked){background:linear-gradient(90deg,#e6c78f24,transparent)}.box input{appearance:none;-webkit-appearance:none;width:16px;height:16px;margin:0 4px;transform:rotate(45deg);border:1px solid var(--gold);cursor:pointer}.box input:checked{background:var(--gold);box-shadow:0 0 16px #e6c78f99}
-.box small{display:block;font-size:16px;color:var(--soft)}.box label b{white-space:nowrap;font:500 27px/1 'Cormorant Garamond',serif;font-variant-numeric:lining-nums;color:var(--gold)}
-.box .btn{width:100%;margin-top:22px;font-size:21px;min-height:66px}.box .n{font-size:16px;margin:18px 0 0;text-align:center;color:var(--soft)}
-#aviso{border:1px solid var(--gold);padding:12px 16px;margin:16px 0 0;font-size:17px}h2,h3{font-variant-numeric:lining-nums}
-</style>
-<section id="oferta"><div class="w buy"><div><div class="caps" style="margin:0 0 36px"><img src="img/capa-cartas.jpg" alt="Capa de Cartas para a Viúva"><img src="img/capa-massagista.jpg" alt="Capa de As Mãos do Massagista"><img src="img/capa-mascaras.jpg" alt="Capa de A Noite das Máscaras"></div><h2>Três perguntas. As respostas custam R$&nbsp;<span data-p="todos">29,90</span>.</h2><ul class="per"><li><svg class="i" aria-hidden="true"><use href="#env"/></svg>Por que o nome do homem das cartas estava numa caixa azul, dentro da casa de Celina?</li><li><svg class="i" aria-hidden="true"><use href="#oleo"/></svg>Por que Elias olhou para Helena como quem a reconhece?</li><li><svg class="i" aria-hidden="true"><use href="#masc"/></svg>Como o homem de máscara sabia da pinta?</li></ul><p style="margin:0;color:var(--soft)">Só dois contos já custariam R$&nbsp;<span id="dois">29,80</span>.</p></div>
-<div class="box"><fieldset><legend>Qual porta você abre?</legend>
-<label><input type="radio" name="k" value="todos" checked><span>Os três contos<small>199 páginas ilustradas</small></span><b>R$ <span data-p="todos">29,90</span></b></label>
-<label><input type="radio" name="k" value="cartas"><span>Cartas para a Viúva</span><b>R$ <span data-p="cartas">14,90</span></b></label>
-<label><input type="radio" name="k" value="massagista"><span>As Mãos do Massagista</span><b>R$ <span data-p="massagista">14,90</span></b></label>
-<label><input type="radio" name="k" value="mascaras"><span>A Noite das Máscaras</span><b>R$ <span data-p="mascaras">14,90</span></b></label></fieldset>
-<button class="btn" id="pagar">Quero as três respostas</button><p id="aviso" role="alert" hidden></p><p class="n">Acesso pelo seu <span style="white-space:nowrap">e-mail</span>, depois do pagamento. Pix ou cartão, pagamento único. Reembolso em até 7 dias. Para maiores de 18 anos.</p></div></div></section>
-
-<style>
-.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:38px;margin-top:56px}.why .i{width:60px;height:60px;stroke-width:.95;margin:0 auto 22px;display:block}.why h3{margin-bottom:12px;font-size:30px}.why p{margin:0;color:var(--soft);font-size:18px}
-@media(max-width:960px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.why{grid-template-columns:minmax(0,1fr);gap:46px}.why p{max-width:20em;margin:auto}}
-</style>
-<section class="c"><div class="w"><h2>Para quem gosta de novela, dorama e um bom segredo</h2><div class="why">
-<div><svg class="i" aria-hidden="true"><use href="#vela"/></svg><h3>Elas no centro</h3><p>Têm 54, 56 e 57 anos, uma vida inteira nas costas e muito desejo. Aqui ninguém é coadjuvante da própria idade.</p></div>
-<div><svg class="i" aria-hidden="true"><use href="#relog"/></svg><h3>Homens que esperam</h3><p>Eles reparam e perguntam “posso?” antes. Todos os encontros são entre adultos que querem estar ali.</p></div>
-<div><svg class="i" aria-hidden="true"><use href="#livro"/></svg><h3>Letra grande</h3><p>Texto bem legível, parágrafos curtos e bem separados. Cada página cabe na tela do celular.</p></div>
-<div><svg class="i" aria-hidden="true"><use href="#olho"/></svg><h3>Discreto</h3><p>É um arquivo no seu aparelho. Não chega pacote em casa e não há livro na cabeceira para explicar.</p></div></div></div></section>
 
 <style>
 .peek{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 0 34px;scrollbar-width:thin;scrollbar-color:#e6c78f66 transparent}.peek img{flex:none;width:min(74vw,320px);scroll-snap-align:start;border-radius:3px;box-shadow:0 18px 44px #0009}
 .arr{display:flex;gap:14px}.arr button{width:58px;height:58px;border-radius:50%;border:1px solid var(--hair);background:none;color:var(--gold);cursor:pointer;display:grid;place-items:center}.arr button:hover{border-color:var(--gold)}
 .pt{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:30px}.pt .lead{margin-bottom:0}
 </style>
-<section><div class="w"><div class="pt"><div><h2>Veja o tamanho da letra</h2><p class="lead">Páginas reais dos três livros, do jeito que aparecem no celular.</p></div><div class="arr"><button id="ant" aria-label="Página anterior"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.300" stroke-linecap="round"><path d="M23 13H3M10 6l-7 7 7 7"/></svg></button><button id="prox" aria-label="Próxima página"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.300" stroke-linecap="round"><path d="M3 13h20M16 6l7 7-7 7"/></svg></button></div></div>
-<div class="peek" id="peek" tabindex="0" aria-label="Páginas dos livros"><img src="img/pag-c8.jpg" alt="Abertura do capítulo 1 de Cartas para a Viúva"><img src="img/pag-c9.jpg" alt="Página de texto de Cartas para a Viúva, com letra grande"><img src="img/pag-m16.jpg" alt="Abertura do capítulo 2 de As Mãos do Massagista"><img src="img/pag-m17.jpg" alt="Página de texto de As Mãos do Massagista"><img src="img/pag-n15.jpg" alt="Abertura do capítulo 2 de A Noite das Máscaras"><img src="img/pag-n17.jpg" alt="Página com o convite do baile de máscaras"></div></div></section>
-
-<style>
-.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;margin-top:46px}@media(max-width:700px){.who{grid-template-columns:minmax(0,1fr);gap:46px}}
-.who h3{font-size:36px;color:var(--gold)}.who ul{list-style:none;padding:0;margin:18px 0 0}.who li{position:relative;padding:15px 0 15px 34px;border-bottom:1px solid #e6c78f2b}
-.who li::before{content:"";position:absolute;left:6px;top:25px;width:9px;height:9px;transform:rotate(45deg);border:1px solid var(--gold)}.yes li::before{background:var(--gold)}
-</style>
-<section><div class="w"><h2>Para saber antes de abrir</h2><div class="who"><div class="yes"><h3>É para quem quer</h3><ul><li>Romance com enredo, mistério e reencontro</li><li>Segredos que só se revelam no fim</li><li>Cenas íntimas escritas com detalhe e sem palavrão</li><li>Terminar a história na mesma noite</li></ul></div>
-<div><h3>Não é para quem procura</h3><ul><li>Romance sem cenas de sexo: aqui elas existem e são explícitas no texto</li><li>Fotos ou desenhos de nudez: as ilustrações são românticas</li><li>Livro impresso: a edição é só digital</li><li>Leitura para menores de 18 anos</li></ul></div></div></div></section>
-
-<style>
-.qz{max-width:860px}#qz{border:1px solid var(--hair);background:var(--panel);border-radius:6px;padding:clamp(26px,5vw,56px);box-shadow:0 0 0 8px #14040a33,0 0 0 9px #e6c78f22;margin:0 9px}
-#qz h3{font-size:clamp(30px,3.800vw,40px)}.st{display:flex;justify-content:center;gap:12px;margin-bottom:22px}.st i{width:9px;height:9px;transform:rotate(45deg);border:1px solid var(--gold)}.st .on{background:var(--gold)}
-.o{display:grid;margin-top:26px}.o button{all:unset;box-sizing:border-box;cursor:pointer;min-height:68px;padding:18px 10px;border-top:1px solid var(--hair);font-size:20px;line-height:1.4;transition:background .25s,color .25s}.o button:hover{color:var(--gold);background:linear-gradient(90deg,transparent,#e6c78f1c,transparent)}.o button:focus-visible{outline:2px solid #ffe3ad}
-.res{display:grid;grid-template-columns:210px minmax(0,1fr);gap:40px;align-items:center;text-align:left}.res img{border-radius:3px;box-shadow:0 22px 50px #000a}@media(max-width:640px){.res{grid-template-columns:minmax(0,1fr)}.res img{width:180px}.res .btn{width:100%;margin-bottom:10px}}
-</style>
-<section id="quiz" class="c"><div class="w qz"><h2>Qual porta você abriria?</h2><p class="lead">Três perguntas, e a cidade indica a sua história.</p><div id="qz" aria-live="polite"></div></div></section>
+<section><div class="w"><div class="pt"><div><h2>Veja o tamanho da letra</h2><p class="lead">Páginas reais dos livros, do jeito que aparecem no celular.</p></div><div class="arr"><button id="ant" aria-label="Página anterior"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.300" stroke-linecap="round"><path d="M23 13H3M10 6l-7 7 7 7"/></svg></button><button id="prox" aria-label="Próxima página"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.300" stroke-linecap="round"><path d="M3 13h20M16 6l7 7-7 7"/></svg></button></div></div>
+<div class="peek" id="peek" tabindex="0" aria-label="Páginas dos livros"><img src="img/pag-p14.jpg" alt="Abertura do capítulo 2 de O Peão e a Patroa"><img src="img/pag-p15.jpg" alt="Página de texto de O Peão e a Patroa, com letra grande"><img src="img/pag-m16.jpg" alt="Abertura do capítulo 2 de As Mãos do Massagista"><img src="img/pag-m17.jpg" alt="Página de texto de As Mãos do Massagista"><img src="img/pag-n15.jpg" alt="Abertura do capítulo 2 de A Noite das Máscaras"><img src="img/pag-n17.jpg" alt="Página com o convite do baile de máscaras"></div></div></section>
 
 <style>#duvidas .w{max-width:860px}details{border-bottom:1px solid var(--hair)}summary{cursor:pointer;padding:24px 50px 24px 0;font:500 27px/1.2 'Cormorant Garamond',serif;list-style:none;position:relative}summary::-webkit-details-marker{display:none}summary::before,summary::after{content:"";position:absolute;right:8px;top:50%;width:19px;height:1px;background:var(--gold);transition:transform .3s}summary::after{transform:rotate(90deg)}[open] summary::after{transform:none}details p{color:var(--soft);max-width:40em}
 footer{padding:50px 0 130px;font-size:16px;color:var(--soft);text-align:center}footer p{margin:10px 0 0}footer .logo{justify-content:center;margin:0 0 18px}
-#bar{position:fixed;inset:auto 0 0;background:linear-gradient(0deg,#14040a 60%,transparent);padding:26px 16px 14px;z-index:8;transform:translateY(110%);transition:transform .3s;visibility:hidden}#bar.on{transform:none;visibility:visible}#bar .btn{width:100%}@media(min-width:821px){#bar{display:none}}</style>
+#bar{position:fixed;inset:auto 0 0;background:linear-gradient(0deg,#0a0506 82%,transparent);padding:30px 16px 14px;z-index:8;transform:translateY(110%);transition:transform .3s;visibility:hidden}#bar.on{transform:none;visibility:visible}#bar .btn{width:100%}.seg{display:flex;justify-content:center;align-items:center;gap:10px;margin:0 0 9px;font-size:16px;color:var(--ink)}.seg i{width:11px;height:11px;transform:rotate(45deg);border:1px solid var(--gold);transition:.5s}.seg i.on{background:var(--gold);box-shadow:0 0 14px #f0c97acc}#toast{position:fixed;left:50%;top:86px;z-index:20;transform:translate(-50%,-30px);opacity:0;pointer-events:none;transition:.45s;background:#f3dcae;color:#35071a;border-radius:99px;padding:11px 22px;font-size:18px;white-space:nowrap;box-shadow:0 12px 34px #000a}#toast.on{opacity:1;transform:translate(-50%,0)}@media(min-width:821px){#bar{display:none}}</style>
 <section id="duvidas"><div class="w"><h2 class="c">Dúvidas</h2><div style="margin-top:34px">
 <details><summary>Como recebo os livros?</summary><p>Assim que o pagamento é confirmado, o acesso chega no seu e-mail. Você entra, toca no livro e ele abre. Também dá para salvar o PDF no celular e ler sem internet.</p></details>
 <details><summary>Consigo ler no celular?</summary><p>Sim. As páginas foram desenhadas no tamanho da tela do celular, com letra grande. Também abrem no tablet e no computador.</p></details>
-<details><summary>Preciso ler na ordem?</summary><p>Não. Cada conto tem começo, meio e fim. As personagens moram na mesma cidade e se cruzam, mas uma história não depende da outra.</p></details>
+<details><summary>Preciso ler na ordem?</summary><p>Não. Cada conto tem começo, meio e fim. Algumas personagens se cruzam, mas uma história não depende da outra.</p></details>
 <details><summary>As cenas são explícitas?</summary><p>No texto, sim, sem palavrão e sempre entre adultos que consentem. Nas ilustrações, não: não há nudez.</p></details>
 <details><summary>É assinatura?</summary><p>Não. Você paga uma vez e o arquivo é seu.</p></details>
 <details><summary>E se eu não gostar?</summary><p>Peça o reembolso em até 7 dias depois da compra e receba o valor de volta.</p></details></div></div></section>
+<section class="c" id="fim"><div class="w"><img src="img/macaneta.jpg" alt="Uma porta entreaberta" class="arch" style="max-width:270px;margin:0 auto 34px"><h2>A porta está encostada.</h2><p class="lead">Hoje à noite, do outro lado, um deles está esperando.</p><button class="btn" data-ir>Quero entrar</button></div></section>
 <footer><div class="w"><span class="logo"><svg class="i" aria-hidden="true"><use href="#fech"/></svg>Segredos de Mulher</span><p>Obras de ficção. Todos os personagens são adultos. Conteúdo para maiores de 18 anos.</p><p id="legal"></p></div></footer>
-<div id="bar"><a class="btn" href="#oferta"><span>Quero descobrir por R$&nbsp;<span data-p="todos">29,90</span></span></a></div>
+<div id="toast" role="status"></div>
+<div id="bar"><p class="seg"><i></i><i></i><i></i><span id="segt">3 segredos para abrir nesta página</span></p><a class="btn" href="#oferta"><span>Escolher meu conto, a partir de R$&nbsp;<span data-p="peao">14,90</span></span></a></div>
 
 <script>
 /* ===== CONFIGURAÇÃO: só mexa aqui ===== */
 const CONFIG = {
   links: {
-    todos: 'https://checkout.payt.com.br/19539d71235b6060fcec02b2ae6a5806',
+    todos: 'https://checkout.payt.com.br/f3b4eb6379256303e68fa9f22dd38a00',
+    dupla: 'https://checkout.payt.com.br/65103d19e80178d90edf29995680c106',
+    peao: 'https://checkout.payt.com.br/67c9304ab25a2a55b6f11e56087a200d',
     cartas: 'https://checkout.payt.com.br/11015ee7c6d6ecc29b72ac382fded621',
     massagista: 'https://checkout.payt.com.br/9d15d52edae41f4e3b21f8a5613e42de',
     mascaras: 'https://checkout.payt.com.br/41148dd29e7cce04c2a3fd5dc6cf2720'
   },   // links do checkout
-  precos: { todos: 29.90, cartas: 14.90, massagista: 14.90, mascaras: 14.90 },
+  precos: { todos: 35.90, dupla: 24.90, peao: 14.90, cartas: 14.90, massagista: 14.90, mascaras: 14.90 },
   pixel: '2442151472987989',                                                         // ID do pixel da Meta
   legal: '[Razão social] · CNPJ [número] · [e-mail de atendimento]'
 };
@@ -244,64 +221,66 @@ const CONFIG = {
 <script>
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],P=CONFIG.precos,br=v=>v.toFixed(2).replace('.',',');
-const nome={todos:'os três contos',cartas:'Cartas para a Viúva',massagista:'As Mãos do Massagista',mascaras:'A Noite das Máscaras'};
-$$('[data-p]').forEach(e=>e.textContent=br(P[e.dataset.p]));$('#dois').textContent=br(P.cartas+P.massagista);
+const nome={todos:'os quatro contos',dupla:'os dois mais quentes',peao:'O Peão e a Patroa',cartas:'Cartas para a Viúva',massagista:'As Mãos do Massagista',mascaras:'A Noite das Máscaras'};
+$$('[data-p]').forEach(e=>e.textContent=br(P[e.dataset.p]));{const t=P.peao+P.massagista+P.mascaras+P.cartas;$('#soma').textContent=br(t);$$('[data-u]').forEach(e=>{const [k,n]=e.dataset.u.split(',');e.textContent=br(Math.ceil(P[k]*100/n)/100)})}
 $$('[data-buy]').forEach(e=>e.textContent=e.dataset.t||`Quero este por R$ ${br(P[e.dataset.buy])}`);
 $('#legal').textContent=CONFIG.legal.includes('[')?'':CONFIG.legal;
 if(CONFIG.pixel){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',CONFIG.pixel);fbq('track','PageView')}
 const ev=(n,d,c)=>window.fbq&&fbq(c?'trackCustom':'track',n,d||{});
 
-$('#lacre').onclick=()=>{$('#fechada').hidden=true;$('#l1').hidden=false;$('#l1').classList.add('in');$('#lenco').focus({preventScroll:true});ev('AbriuCarta',{},1)};
-$('#lenco').onclick=e=>{e.target.hidden=true;$('#l2').classList.add('in');$('#l2').hidden=false;$('#cartaimg').src='img/lenco.jpg';$('#cartaimg').alt='Celina amarra o lenço vermelho na janela, à noite';ev('AmarrouLenco',{},1)};
+const SG=new Set(),segredo=k=>{if(SG.has(k))return;SG.add(k);const n=SG.size,f=3-n;$$('.seg i').forEach((e,i)=>e.classList.toggle('on',i<n));$('#segt').textContent=f?`${n} de 3 segredos abertos`:'Os outros só abrem dentro do livro';$('#toast').textContent=f?`Você abriu ${n} de 3 segredos`:'Você abriu os 3 segredos';$('#toast').classList.add('on');setTimeout(()=>$('#toast').classList.remove('on'),2200);navigator.vibrate&&navigator.vibrate(25);if(!f)ev('AbriuTodos',{},1)};
+const luz=()=>{segredo('peao');if($('#banho').classList.contains('luz'))return;$('#banho').classList.add('luz');$('#b0').hidden=true;$('#b1').hidden=false;$('#b1').classList.add('in');ev('AcendeuLanterna',{},1)};
+{const c=$('#cx');let n=0,lx,ly;const mv=e=>{if($('#banho').classList.contains('luz'))return;const b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width,y=(e.clientY-b.top)/b.height;c.classList.remove('solta');c.style.setProperty('--x',x*100+'%');c.style.setProperty('--y',y*100+'%');if(lx!=null)n+=Math.hypot(x-lx,y-ly);lx=x;ly=y;$('#lanterna').textContent=n>.35?'Tem alguém ali…':'Continue procurando…';if(n>.7&&x>.3&&y>.12&&y<.8){luz()}};
+c.onpointerdown=e=>{if(e.target.id==='lanterna')return;n+=.2;mv(e)};c.onpointermove=e=>{if(e.pointerType==='mouse'||e.buttons)mv(e)}}
+$('#lanterna').onclick=luz;
+const fim=t=>{$('#b1').hidden=true;$('#bt').textContent=t;$('#b2').hidden=false;$('#b2').classList.add('in');ev('EscolheuPeao',{},1)};
+$('#perto').onclick=()=>fim('Eugênia também chegou. Mas primeiro gritou com ele, porque era o que ela fazia quando sentia calor.');
+$('#embora').onclick=()=>fim('Eugênia também quis ir embora. Só que as pernas não obedeceram.');
+$$('[data-ja2]').forEach(b=>{b.textContent=`Quero ler por R$ ${br(P[b.dataset.ja2])}`;b.onclick=()=>comprar(b.dataset.ja2)});
+$$('#pontos button').forEach(b=>b.onclick=()=>{$$('#pontos button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#mimg').src='img/ombro.jpg';$('#mimg').alt='As mãos de Elias nos ombros de Helena';const ok='s' in b.dataset;$('#toque').innerHTML=`<p style="font-size:21px" class="in">${b.dataset.r}</p>${ok?`<button class="btn" id="mq">Descobrir o segredo por R$ ${br(P.massagista)}</button>`:'<p style="color:var(--soft)">Tente outro lugar.</p>'}`;if(ok){segredo('massagista');$('#mq').onclick=()=>comprar('massagista');ev('AchouSegredo',{},1)}});
 
-$$('.sus button').forEach(b=>b.onclick=()=>{$$('.sus button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#palpite').textContent=b.dataset.r+' Quer ter certeza? Está tudo em Cartas para a Viúva.'});
-
-const C=[['lenco','O olhar','Eu passava na calçada e esqueci para onde estava indo.','Tudo começa pequeno. Alguém repara numa mulher que já tinha se acostumado a não ser vista.'],
-['resposta','A espera','Vi o lenço e precisei me sentar.','Cartas, cartões, convites. Ela volta a olhar o relógio e a passar batom para ir à padaria.'],
-['maos','O primeiro toque','Fazia oito anos que ninguém a tocava.','É quase nada. E é nele que ela pensa antes de dormir.'],
+const C=[['descalco','O olhar','A senhora, por exemplo, tá com calor.','Ele chega descalço, com a camisa aberta. Ela diz que está é com raiva.'],
+['botas','A ordem','Limpe assim.','Ela podia tirar a bota. Preferiu esticar a perna. E ele se ajoelhou.'],
+['maos','O primeiro toque','Fazia oito anos que ninguém a tocava.','Na casa do massagista, é quase nada. E é nele que ela pensa antes de dormir.'],
 ['danca','O convite','Uma dança. E, se você quiser, uma noite.','Eles estão perto o bastante para sentir a respiração um do outro. E ele espera a resposta.'],
 ['macaneta','A porta fechada',null,'Daqui em diante, só no livro. As cenas íntimas são explícitas, escritas sem pressa, sem palavrão e do ponto de vista dela.']];
 C.forEach(c=>{new Image().src=`img/${c[0]}.jpg`});
 $('#temp').oninput=e=>{const c=C[e.target.value];e.target.style.setProperty('--k',e.target.value);$('#calimg').src=`img/${c[0]}.jpg`;e.target.setAttribute('aria-valuetext',c[1]);$('#caltx').innerHTML=`<h3>${c[1]}</h3>${c[2]?`<q>${c[2]}</q>`:''}<p style="margin-top:14px">${c[3]}</p>${c[2]?'':'<a class="btn" href="#oferta">Quero ler o resto</a>'}`};
 
 const T=$$('[role=tab]'),tab=i=>T.forEach((t,j)=>{t.setAttribute('aria-selected',i===j);t.tabIndex=i===j?0:-1;$('#p'+j).hidden=i!==j});
-T.forEach((t,i)=>{t.onclick=()=>tab(i);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=(i+d+3)%3;tab(n);T[n].focus()}}});
+T.forEach((t,i)=>{t.onclick=()=>tab(i);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=(i+d+T.length)%T.length;tab(n);T[n].focus()}}});
 
 $$('[data-aba]').forEach(e=>e.onclick=()=>tab(+e.dataset.aba));
-const K=['cartas','massagista','mascaras'],Q=[['O que mais prende você numa história?',['Uma carta que chega na hora certa','Um cuidado que ela não recebia há anos','Um segredo que só os dois sabem']],
-['Que homem você quer encontrar na página?',['O que esperou a vida inteira','O mais novo, de voz grave e mãos calmas','O que esconde o rosto e sabe tudo dela']],
-['Onde a noite acontece?',['Numa rua de pedra, com chuva na janela','Numa casa no fim da rua, com cheiro de lavanda','Num casarão iluminado só por velas']]];
-const R={cartas:'Você gosta de amor que ficou guardado. Celina recebe a primeira carta numa terça-feira, e a cidade inteira vira suspeita.',massagista:'Você gosta de quem cuida. Helena chega com o ombro travado e sai com uma pergunta que esperou oito anos.',mascaras:'Você gosta de mistério até a última página. Marlene aceita o convite, e nada ali é o que parece.'};
-let a=[];const quiz=()=>{const i=a.length,q=$('#qz');if(i<3){q.innerHTML=`<div class="st" role="img" aria-label="Pergunta ${i+1} de 3">${[0,1,2].map(j=>`<i class="${j<=i?'on':''}"></i>`).join('')}</div><h3>${Q[i][0]}</h3><div class="o">${Q[i][1].map((o,j)=>`<button data-j="${j}">${o}</button>`).join('')}</div>`;q.querySelectorAll('button').forEach(b=>b.onclick=()=>{a.push(+b.dataset.j);quiz()})}
-else{const n=[0,1,2].map(j=>a.filter(x=>x===j).length),m=Math.max(...n),k=K[m>1?n.indexOf(m):a[0]];q.innerHTML=`<div class="res"><img src="img/capa-${k}.jpg" alt=""><div><h3 style="font-size:36px;margin-bottom:12px">${nome[k]}</h3><p>${R[k]}</p><button class="btn" id="qb">Quero este conto</button> <button class="btn line" id="qr">Refazer</button></div></div>`;$('#qb').onclick=()=>comprar(k);$('#qr').onclick=()=>{a=[];quiz()};ev('FezQuiz',{conto:k},1)}};quiz();
-
 const pk=$('#peek'),go=d=>pk.scrollBy({left:d*(pk.firstElementChild.offsetWidth+24),behavior:'smooth'});$('#ant').onclick=()=>go(-1);$('#prox').onclick=()=>go(1);
 
-const sel=()=>$('[name=k]:checked').value,upd=()=>{const k=sel();$('#pagar').textContent=k==='todos'?'Quero as três respostas':`Quero ${nome[k]}`;$('#aviso').hidden=true};
+const sel=()=>$('[name=k]:checked').value,upd=()=>{const k=sel();$('#pagar').textContent=k==='todos'?`Quero os quatro por R$\u00a0${br(P.todos)}`:`Quero ${nome[k]} por R$\u00a0${br(P[k])}`;$('#aviso').hidden=true};
 const pick=(k,rola=true)=>{$(`[name=k][value=${k}]`).checked=true;upd();if(rola)$(innerWidth<821?'.box':'#oferta').scrollIntoView()};
 $$('[name=k]').forEach(r=>r.onchange=upd);$$('[data-buy]').forEach(b=>b.onclick=e=>{e.preventDefault();comprar(b.dataset.buy)});upd();
 $('#pagar').onclick=()=>{const k=sel(),l=CONFIG.links[k];if(!l){$('#aviso').textContent='As vendas abrem em breve. Volte daqui a pouco.';$('#aviso').hidden=false;return}
 ev('ClicouComprar',{value:P[k],currency:'BRL',content_name:nome[k]},1);const u=new URL(l);new URLSearchParams(location.search).forEach((v,n)=>u.searchParams.set(n,v));setTimeout(()=>{location.href=u},150)};
 
 const LV={
+peao:{n:'O Peão e a Patroa',h:'Debaixo da bica',c:'olhar',t:['Atravessou o terreiro com a lanterna apagada. Ia ensaiando os gritos. <em>[…]</em> Ouviu água.','E esqueceu todos. <em>[…]</em>','No peito largo, os pelos escuros seguravam a espuma e a soltavam aos poucos, em fios brancos, que desciam pela barriga firme. O olhar dela foi atrás de um deles. Passou pelo umbigo, seguiu o caminho de pelos, foi descendo com a água.','E parou.'],b:'Descobrir o que ela viu'},
 cartas:{n:'Cartas para a Viúva',h:'Faltavam três botões',c:'travessia',t:['— Posso?','Era a oitava vez que ele perguntava. <em>[…]</em>','— Pode.','O botão cedeu. <em>[…]</em>','— Faltam três — disse ele, com a voz rouca <em>[…]</em>','— Anda logo.','Ela sentiu que ele sorria.','— Não. <em>[…]</em>','Naquela manhã, ela ainda não sabia quem era o homem das cartas. Agora sabia.'],b:'Descobrir quem é ele'},
 massagista:{n:'As Mãos do Massagista',h:'Às oito, sozinha',c:'elias',t:['De repente, os dedos dele pararam num ponto abaixo do ombro esquerdo. Elias se abaixou. A boca ficou perto do ouvido dela.','— A senhora está guardando um segredo aqui — disse.','Helena abriu os olhos.','Ela estava. Nunca o tinha contado a ninguém <em>[…]</em>','— Às oito da noite. Se quiser voltar, venha sozinha.'],b:'Descobrir o segredo'},
 mascaras:{n:'A Noite das Máscaras',h:'A única condição',c:'danca',t:['— Eu não sei quem é o senhor.','— Mas eu sei quem é você. Sei que você gosta de chuva. Sei que chora em casamento. Sei de uma pinta que você tem, num lugar que ninguém vê há muito tempo.','O coração dela disparou. <em>[…]</em>','— Uma dança — disse ele. — E, se você quiser, uma noite. Com uma única condição.','— Qual?'],b:'Descobrir a condição'}};
 Object.values(LV).forEach(l=>{new Image().src=`img/${l.c}.jpg`});
 const comprar=k=>{pick(k,!CONFIG.links[k]);if(CONFIG.links[k])$('#pagar').click()};
-const abrir=k=>{const l=LV[k],o=Object.keys(LV).filter(x=>x!==k),A=$('#aberto');$('.livros').classList.add('off');
+const abrir=k=>{const l=LV[k],o=Object.keys(LV).filter(x=>x!==k),A=$('#aberto');($('.livros').classList.add('off'),$('.mais').classList.add('off'));
 setTimeout(()=>{$('#escolha').hidden=true;A.hidden=false;A.classList.remove('vira');
 A.innerHTML=`<div class="folhas"><div class="pag"><img class="cena" src="img/${l.c}.jpg" alt=""><h2 tabindex="-1">${l.h}</h2><div class="t">${l.t.map((x,i)=>`<p${i===l.t.length-1?' class="f"':''}>${x}</p>`).join('')}</div><button class="btn" data-ja="${k}"><span>${l.b} por R$&nbsp;${br(P[k])}</span></button></div><div class="tampa" aria-hidden="true"><img src="img/capa-${k}.jpg" alt=""><img class="v" src="img/${l.c}.jpg" alt=""></div></div>
-<div class="trancado"><div class="dois">${o.map(x=>`<button data-nao="${x}" aria-label="${LV[x].n}, trancado"><img src="img/capa-${x}.jpg" alt=""><svg class="i" aria-hidden="true"><use href="#cad"/></svg></button>`).join('')}</div><p id="tr" role="status"><b>Os outros dois continuam trancados</b>Um conto custa R$&nbsp;${br(P[k])}. Os três, R$&nbsp;${br(P.todos)}.</p><button class="btn" data-ja="todos"><span>Destrancar os três</span></button></div>
+<div class="trancado"><div class="dois">${o.map(x=>`<button data-nao="${x}" aria-label="${LV[x].n}, trancado"><img src="img/capa-${x}.jpg" alt=""><svg class="i" aria-hidden="true"><use href="#cad"/></svg></button>`).join('')}</div><p id="tr" role="status"><b>Os outros três continuam trancados</b>Um conto custa R$&nbsp;${br(P[k])}. Os quatro, R$&nbsp;${br(P.todos)}.</p><button class="btn" data-ja="todos"><span>Destrancar os quatro</span></button></div>
 <div class="cv"><button class="volta">Trocar de livro</button></div>`;
 A.querySelectorAll('[data-ja]').forEach(b=>b.onclick=()=>comprar(b.dataset.ja));
-A.querySelectorAll('[data-nao]').forEach(b=>b.onclick=()=>{b.classList.remove('nao');void b.offsetWidth;b.classList.add('nao');$('#tr').innerHTML=`<b>${LV[b.dataset.nao].n} está trancado</b>Ele abre quando você leva os três por R$&nbsp;${br(P.todos)}.`});
-A.querySelector('.volta').onclick=()=>{A.hidden=true;$('#escolha').hidden=false;$('.livros').classList.remove('off');$(`[data-abre=${k}]`).focus()};
+A.querySelectorAll('[data-nao]').forEach(b=>b.onclick=()=>{b.classList.remove('nao');void b.offsetWidth;b.classList.add('nao');$('#tr').innerHTML=`<b>${LV[b.dataset.nao].n} está trancado</b>Ele abre quando você leva os quatro por R$&nbsp;${br(P.todos)}.`});
+A.querySelector('.volta').onclick=()=>{A.hidden=true;$('#escolha').hidden=false;($('.livros').classList.remove('off'),$('.mais').classList.remove('off'));$(`[data-abre=${k}]`).focus()};
 const y=A.getBoundingClientRect().top+scrollY-90;if(scrollY>y)scrollTo({top:y});
 setTimeout(()=>{A.classList.add('vira');A.querySelector('h2').focus({preventScroll:true})},420);
-$('#bar .btn').innerHTML=`<span>Destrancar os três por R$&nbsp;${br(P.todos)}</span>`},300);ev('AbriuLivro',{conto:k},1)};
+},300);segredo('livro');ev('AbriuLivro',{conto:k},1)};
 $$('[data-abre]').forEach(b=>b.onclick=()=>abrir(b.dataset.abre));
-$('#bar .btn').onclick=e=>{e.preventDefault();comprar('todos')};
+$('[data-ir]').onclick=()=>$('.box').scrollIntoView();
+$('#bar .btn').onclick=e=>{e.preventDefault();$('.box').scrollIntoView()};
+const q0=new URLSearchParams(location.search).get('conto');if(LV[q0])abrir(q0);
 let off=1,hid=1;const bar=()=>$('#bar').classList.toggle('on',!hid&&!!off);
 const ioH=new IntersectionObserver(x=>{hid=x[0].isIntersecting;bar()});ioH.observe($('.hero'));const ioO=new IntersectionObserver(x=>{off=!x[0].isIntersecting;bar()});ioO.observe($('#oferta'));
 }
