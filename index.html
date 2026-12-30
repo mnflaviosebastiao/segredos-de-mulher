@@ -281,6 +281,7 @@ $$('[data-abre]').forEach(b=>b.onclick=()=>abrir(b.dataset.abre));
 $('#inicio').onclick=e=>{e.preventDefault();const v=$('#aberto .volta');if(v&&!$('#aberto').hidden)v.click();document.activeElement.blur();scrollTo({top:0,behavior:'smooth'})};
 $('[data-ir]').onclick=()=>$('.box').scrollIntoView();
 $('#bar .btn').onclick=e=>{e.preventDefault();$('.box').scrollIntoView()};
+if(new URLSearchParams(location.search).get('cena')==='botas')Object.assign(LV.peao,{h:'As botas',c:'botas',b:'Descobrir o que ele fez',t:['— Limpe — ordenou.','— Sim senhora. Pode tirar.','Podia. Era só tirar. Eugênia se sentou na cadeira de couro, cruzou os braços e esticou a perna.','— Limpe assim.','Bento se ajoelhou. <em>[…]</em> Para firmar a bota, fechou a outra mão atrás da panturrilha dela <em>[…]</em>','— A senhora tem a perna macia — disse Bento, baixo <em>[…]</em>','Ficaram assim. A mão dele subiu mais um pouquinho.']});
 const q0=new URLSearchParams(location.search).get('conto');if(LV[q0])abrir(q0);
 let off=1,hid=1;const bar=()=>$('#bar').classList.toggle('on',!hid&&!!off);
 const ioH=new IntersectionObserver(x=>{hid=x[0].isIntersecting;bar()});ioH.observe($('.hero'));const ioO=new IntersectionObserver(x=>{off=!x[0].isIntersecting;bar()});ioO.observe($('#oferta'));
