@@ -51,6 +51,8 @@ section{padding:clamp(18px,3vw,34px) 0}.claro{padding-top:clamp(50px,6vw,80px)}#
 @media(max-width:820px){.cap4{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 14px}.cap4 h3{font-size:23px}.cap4 p{font-size:17px}.cap4 .ler{font-size:18px}.tres{gap:12px}.tres{grid-template-columns:repeat(3,minmax(0,1fr))}.tres p,.tres .btn{display:none}.tres h3{font-size:18px;margin:10px 0}.tres .ler{min-height:46px;font-size:16px}}
 .outros{text-align:center;margin:24px 0 0}.outros a{color:var(--ink);display:inline-block;padding:10px}
 .peek{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 0 24px;scrollbar-width:thin;scrollbar-color:#e6c78f66 transparent}.peek img{flex:none;width:min(66vw,280px);scroll-snap-align:start;border-radius:4px}
+.zapl{display:flex;align-items:center;justify-content:center;gap:9px;min-height:48px;margin-top:10px;font-size:18px;text-align:center;color:inherit;text-underline-offset:4px}.zapl svg{width:24px;height:24px;flex:none;color:#1c8f4c}.ofe .zapl,.par .zapl{color:var(--ink)}.ofe .zapl svg,.par .zapl svg{color:#3ddc7c}.par .zapl{grid-column:1/-1;margin-top:0}
+#zap{display:flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 18px 0 14px;border-radius:14px;background:#1c8f4c;color:#fff;text-decoration:none;font-weight:500;font-size:17px;flex:none}#zap svg{width:27px;height:27px}header .btn{margin-left:-16px}@media(max-width:820px){#zap{width:46px;padding:0}#zap span{display:none}header .btn{margin-left:-4px;padding:8px 14px}.logo{font-size:21px}.logo .i{width:26px;height:26px}}@media(max-width:350px){.logo .i{display:none}.logo{font-size:19px}}
 #duvidas .w{max-width:860px}details{border-bottom:1px solid var(--hair)}summary{cursor:pointer;padding:22px 50px 22px 0;font:500 27px/1.2 'Cormorant Garamond',serif;list-style:none;position:relative}summary::-webkit-details-marker{display:none}summary::before,summary::after{content:"";position:absolute;right:8px;top:50%;width:19px;height:1px;background:var(--gold);transition:transform .3s}summary::after{transform:rotate(90deg)}[open] summary::after{transform:none}details p{color:var(--soft);max-width:40em}
 .par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:680px;margin:34px auto 0}
 footer{padding:50px 0 130px;font-size:16px;color:var(--soft);text-align:center}footer p{margin:10px 0 0}footer .logo{justify-content:center;margin:0 0 18px}
@@ -72,7 +74,7 @@ footer{padding:50px 0 130px;font-size:16px;color:var(--soft);text-align:center}f
 <symbol id="relog" viewBox="0 0 48 48"><circle cx="24" cy="29" r="15"/><circle cx="24" cy="29" r="12"/><path d="M24 14v-4M21 10h6M24 7a3.500 3.500 0 1 1 .1 0M24 20v9l6 4M24 18.500v1M24 38.500v1M13.500 29h1M33.500 29h1"/></symbol>
 </defs></svg>
 <header><div class="w"><a class="logo" id="inicio" href="/" aria-label="Segredos de Mulher, voltar ao início"><svg class="i" aria-hidden="true"><use href="#fech"/></svg>Segredos de Mulher</a>
-<nav><a href="#livros">Os contos</a><a href="#duvidas">Dúvidas</a></nav><button class="btn" id="topo">Comprar</button></div></header>
+<nav><a href="#livros">Os contos</a><a href="#duvidas">Dúvidas</a></nav><a id="zap" aria-label="Comprar pelo WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 20l1.300-4.200A8.200 8.200 0 1 1 8.500 19z"/><path d="M8.500 11h7M8.500 14h4.500"/></svg><span>WhatsApp</span></a><button class="btn" id="topo">Comprar</button></div></header>
 <main>
 <section class="abre"><div class="w"><h1>Quatro mulheres. Quatro segredos.</h1><p class="lead">Toque em uma capa e leia um pedaço da história.</p></div></section>
 <section id="livros"><div class="w"></div></section>
@@ -102,6 +104,7 @@ const CONFIG = {
   precos: { todos: 35.90, dupla: 24.90, peao: 14.90, cartas: 14.90, massagista: 14.90, mascaras: 14.90 },
   pixel: '',                                                         // ID do pixel da Meta
   ajuda: 'segredosdemulher.contos@gmail.com',                                            // e-mail de ajuda; vazio esconde a linha
+  whats: '',                                                                        // WhatsApp com 55 e DDD, so numeros
   legal: '[Razão social] · CNPJ [número] · [e-mail de atendimento]'
 };
 </script>
@@ -110,6 +113,7 @@ const CONFIG = {
 if(CONFIG.pixel){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',CONFIG.pixel);fbq('track','PageView')}
 const ev=(n,d,c)=>window.fbq&&fbq(c?'trackCustom':'track',n,d||{});
 
+const zi='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 20l1.300-4.200A8.200 8.200 0 1 1 8.500 19z"/><path d="M8.500 11h7M8.500 14h4.500"/></svg>';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],P=CONFIG.precos,br=v=>'R$\u00a0'+v.toFixed(2).replace('.',','),Q=new URLSearchParams(location.search);
 const LV={
 peao:{n:'O Peão e a Patroa',p:89,l:'Ela viu o peão no banho',r:[
@@ -136,6 +140,10 @@ $$('.par').forEach(e=>e.innerHTML=(K?cb(K,1):`<button class="btn vinho" data-esc
 $('#topo').onclick=()=>K?comprar(K):sobe();
 $('#inicio').onclick=e=>{e.preventDefault();K?location.href=lk(''):scrollTo({top:0,behavior:'smooth'})};
 const B=$('#bar .btn');B.innerHTML=K?`Comprar este conto<small>${br(P[K])} no Pix ou cartão</small>`:`Escolher um conto<small>${br(P.peao)} cada</small>`;if(K)B.dataset.c=K;else B.onclick=sobe;
+const zu=k=>'https://wa.me/'+CONFIG.whats+'?text='+encodeURIComponent(k==='todos'?`Oi! Quero comprar os quatro contos por ${br(P.todos)}`:k?`Oi! Quero comprar ${LV[k].n} por ${br(P[k])}`:'Oi! Quero comprar um conto do Segredos de Mulher');
+const zl=k=>`<a class="zapl" data-z="${k}" href="${zu(k)}" target="_blank" rel="noopener">${zi}Comprar pelo WhatsApp</a>`;
+$$('.tre .btn').forEach(b=>b.insertAdjacentHTML('afterend',zl(b.dataset.c)));$('.ofe .btn').insertAdjacentHTML('afterend',zl('todos'));$$('.par').forEach(e=>e.insertAdjacentHTML('beforeend',zl(K)));
+$('#zap').href=zu(K);$('#zap').dataset.z=K;$$('[data-z]').forEach(a=>a.addEventListener('click',()=>ev('ClicouWhatsApp',{conto:a.dataset.z||'inicio'},1)));
 $$('[data-c]').forEach(b=>b.onclick=()=>comprar(b.dataset.c));
 const v=new Set,io=new IntersectionObserver(x=>{x.forEach(e=>e.isIntersecting?v.add(e.target):v.delete(e.target));if(v.size&&!io.f){io.f=1;ev('ViuComprar',{conto:K||'inicio'},1)}$('#bar').classList.toggle('on',!v.size)});$$('main .btn').forEach(b=>io.observe(b));io.observe($('.preco'));
 }
