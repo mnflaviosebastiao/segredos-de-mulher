@@ -84,7 +84,7 @@ header .btn{min-height:46px;padding:8px 22px;font-size:17px;color:#35071a;white-
 .tampa{left:0;width:100%}.tampa .v{display:none}.tampa img{object-position:50% 0}
 .trancado{grid-template-columns:minmax(0,1fr);gap:16px;padding:20px 18px}.trancado p{order:-1}.trancado .dois button{width:56px}.trancado .dois{gap:8px}.trancado>.btn{grid-column:1/-1;width:100%;padding-inline:14px}.trancado p{font-size:18px}.trancado p b{font-size:26px}.garante{flex-direction:column;align-items:flex-start;max-width:300px;margin-inline:auto}}
 </style>
-<header><div class="w"><span class="logo"><svg class="i" aria-hidden="true"><use href="#fech"/></svg>Segredos de Mulher</span>
+<header><div class="w"><a class="logo" id="inicio" href="/" aria-label="Segredos de Mulher, voltar ao início" style="color:inherit;text-decoration:none"><svg class="i" aria-hidden="true"><use href="#fech"/></svg>Segredos de Mulher</a>
 <nav><a href="#banho">O peão</a><a href="#maos">O massagista</a><a href="#contos">Os contos</a><a href="#duvidas">Dúvidas</a></nav>
 <a class="btn" href="#oferta">Quero ler</a></div></header>
 <section class="hero"><div class="w">
@@ -278,6 +278,7 @@ const y=A.getBoundingClientRect().top+scrollY-90;if(scrollY>y)scrollTo({top:y});
 setTimeout(()=>{A.classList.add('vira');A.querySelector('h2').focus({preventScroll:true})},420);
 },300);segredo('livro');ev('AbriuLivro',{conto:k},1)};
 $$('[data-abre]').forEach(b=>b.onclick=()=>abrir(b.dataset.abre));
+$('#inicio').onclick=e=>{e.preventDefault();const v=$('#aberto .volta');if(v&&!$('#aberto').hidden)v.click();document.activeElement.blur();scrollTo({top:0,behavior:'smooth'})};
 $('[data-ir]').onclick=()=>$('.box').scrollIntoView();
 $('#bar .btn').onclick=e=>{e.preventDefault();$('.box').scrollIntoView()};
 const q0=new URLSearchParams(location.search).get('conto');if(LV[q0])abrir(q0);
